@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ravyansh Pandey | Full Stack Developer</title>
+    <meta name="description" content="Portfolio of Ravyansh Pandey, a highly motivated full stack developer specializing in MERN stack, APIs, and scalable web architectures.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+
+    <!-- Live Particle Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Ambient Glowing Orbs -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="nav-content">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>RP<span class="logo-accent">/&gt;</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about"><span class="nav-num">01.</span> About</a></li>
+                <li><a href="#skills"><span class="nav-num">02.</span> Skills</a></li>
+                <li><a href="#projects"><span class="nav-num">03.</span> Projects</a></li>
+                <li><a href="#experience"><span class="nav-num">04.</span> Leadership</a></li>
+                <li><a href="#contact"><span class="nav-num">05.</span> Contact</a></li>
+            </ul>
+            <a href="mailto:ravyanshpandey@gmail.com" class="nav-cta-btn">Hire Me</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section hidden-element">
+            <div class="hero-layout">
+                <div class="hero-content">
+                    <div class="status-badge">
+                        <span class="pulse-dot"></span> Available for Opportunities
+                    </div>
+                    <h1 class="hero-name">Ravyansh <span class="gradient-text">Pandey</span></h1>
+                    <h2 class="hero-title">Full Stack Web Developer <span class="accent-code">&amp; API Architect</span></h2>
+                    <p class="hero-description">
+                        Computer Science Engineer specializing in scalable web applications, RESTful microservices, and robust database architectures using the <strong>MERN</strong> &amp; <strong>PERN</strong> stacks.
+                    </p>
+                    
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Projects</span>
+                            <i class="ph ph-arrow-right"></i>
+                        </a>
+                        <a href="https://github.com/ravyanshpandey" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <i class="ph ph-github-logo"></i> GitHub
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn btn-icon" aria-label="LinkedIn">
+                            <i class="ph ph-linkedin-logo"></i>
+                        </a>
+                    </div>
+
+                    <!-- Quick Metrics Strip -->
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">2027</span>
+                            <span class="stat-label">Graduating CSE</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label">Full Stack Apps</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number">MERN</span>
+                            <span class="stat-label">Core Specialization</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile Photo Card (Framed Formally) -->
+                <div class="hero-image-wrapper">
+                    <div class="profile-card-container">
+                        <div class="profile-card-glow"></div>
+                        <div class="profile-frame">
+                            <img src="profile.jpg" alt="Ravyansh Pandey - Full Stack Developer" class="profile-pic">
+                            <div class="profile-overlay-gradient"></div>
+                        </div>
+                        <div class="floating-badge badge-top">
+                            <i class="ph ph-lightning"></i> MERN Specialist
+                        </div>
+                        <div class="floating-badge badge-bottom">
+                            <i class="ph ph-graduation-cap"></i> B.Tech CSE @ AKTU
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="section-header hidden-element">
+                <span class="section-tag">01. WHO I AM</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            
+            <div class="about-grid hidden-element">
+                <div class="glass-card about-text-card">
+                    <div class="card-icon-wrapper">
+                        <i class="ph ph-user-focus"></i>
+                    </div>
+                    <h3>Engineering Mindset &amp; Vision</h3>
+                    <p>
+                        I am a highly driven Computer Science &amp; Engineering undergraduate at <strong>Babu Banarasi Das NIIT (AKTU)</strong>, Lucknow. My passion lies in building modern, high-performance web applications that bridge intuitive design with robust backend architecture.
+                    </p>
+                    <p>
+                        With a deep foundation in Data Structures, Algorithms, and Database Management, I thrive on writing clean, maintainable code and building end-to-end solutions that solve real-world problems.
+                    </p>
+
+                    <div class="personal-highlights">
+                        <div class="highlight-item">
+                            <i class="ph ph-check-circle"></i>
+                            <span>Strong background in DSA &amp; OOP principles</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="ph ph-check-circle"></i>
+                            <span>RESTful API design &amp; JWT Authentication</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="ph ph-check-circle"></i>
+                            <span>Proven technical leadership &amp; event management</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card education-card">
+                    <div class="card-icon-wrapper">
+                        <i class="ph ph-graduation-cap"></i>
+                    </div>
+                    <h3>Education Journey</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-badge">Present</span>
+                                <h4>Bachelor of Technology (B.Tech) - CSE</h4>
+                                <p class="timeline-org">Babu Banarasi Das NIIT (AKTU Affiliated), Lucknow</p>
+                                <p class="timeline-date">2023 – 2027 (Expected)</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>Intermediate (12th Grade) - CBSE</h4>
+                                <p class="timeline-org">BSS Public School, Raebareli, UP</p>
+                                <p class="timeline-date">2022</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>High School (10th Grade) - CBSE</h4>
+                                <p class="timeline-org">Lucknow Public School, Lucknow, UP</p>
+                                <p class="timeline-date">2020</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="section-header hidden-element">
+                <span class="section-tag">02. TECHNICAL PROFICIENCY</span>
+                <h2 class="section-title">Skills &amp; Ecosystem</h2>
+            </div>
+
+            <div class="skills-grid hidden-element">
+                <div class="skill-category glass-card">
+                    <div class="category-header">
+                        <div class="icon-box"><i class="ph ph-code"></i></div>
+                        <h3>Languages</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tech-pill"><i class="ph ph-coffee"></i> Java</span>
+                        <span class="tech-pill"><i class="ph ph-terminal-window"></i> JavaScript</span>
+                        <span class="tech-pill"><i class="ph ph-database"></i> SQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card">
+                    <div class="category-header">
+                        <div class="icon-box"><i class="ph ph-layout"></i></div>
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tech-pill"><i class="ph ph-file-html"></i> HTML5</span>
+                        <span class="tech-pill"><i class="ph ph-file-css"></i> CSS3</span>
+                        <span class="tech-pill"><i class="ph ph-atom"></i> React.js</span>
+                        <span class="tech-pill"><i class="ph ph-wind"></i> Tailwind CSS</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card">
+                    <div class="category-header">
+                        <div class="icon-box"><i class="ph ph-cpu"></i></div>
+                        <h3>Backend &amp; DB</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tech-pill"><i class="ph ph-tree-structure"></i> Node.js</span>
+                        <span class="tech-pill"><i class="ph ph-lightning"></i> Express.js</span>
+                        <span class="tech-pill"><i class="ph ph-leaf"></i> MongoDB</span>
+                        <span class="tech-pill"><i class="ph ph-database"></i> MySQL</span>
+                        <span class="tech-pill"><i class="ph ph-database"></i> PostgreSQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card">
+                    <div class="category-header">
+                        <div class="icon-box"><i class="ph ph-wrench"></i></div>
+                        <h3>Tools &amp; Workflow</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tech-pill"><i class="ph ph-git-branch"></i> Git</span>
+                        <span class="tech-pill"><i class="ph ph-github-logo"></i> GitHub</span>
+                        <span class="tech-pill"><i class="ph ph-code-block"></i> VS Code</span>
+                        <span class="tech-pill"><i class="ph ph-paper-plane-tilt"></i> Postman</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="section-header hidden-element">
+                <span class="section-tag">03. MY WORK</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+
+            <div class="projects-grid">
+                <!-- MealMitra Card -->
+                <div class="project-card glass-card hidden-element">
+                    <div class="project-banner">
+                        <span class="project-tag">Full Stack MERN</span>
+                        <div class="project-links">
+                            <a href="https://github.com/ravyanshpandey" target="_blank" aria-label="GitHub Repository">
+                                <i class="ph ph-github-logo"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-name">MealMitra</h3>
+                        <p class="project-role">Food Delivery Web Platform</p>
+                        <p class="project-description">
+                            A comprehensive full-stack food delivery application built with the MERN stack. Features modular React frontend components, image uploads, and a scalable RESTful Node.js/Express backend.
+                        </p>
+                        <ul class="project-highlights">
+                            <li><i class="ph ph-caret-right"></i> Implemented JWT-based authentication for secure route protection.</li>
+                            <li><i class="ph ph-caret-right"></i> Managed global application state seamlessly using React Context API.</li>
+                            <li><i class="ph ph-caret-right"></i> Modeled scalable MongoDB schemas with robust file/image handling.</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span>React.js</span>
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                        <span>MongoDB</span>
+                        <span>JWT</span>
+                    </div>
+                </div>
+
+                <!-- Vendora Card -->
+                <div class="project-card glass-card hidden-element">
+                    <div class="project-banner">
+                        <span class="project-tag">Full Stack PERN</span>
+                        <div class="project-links">
+                            <a href="https://github.com/ravyanshpandey" target="_blank" aria-label="GitHub Repository">
+                                <i class="ph ph-github-logo"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-name">Vendora</h3>
+                        <p class="project-role">Multi-Vendor E-Commerce Platform</p>
+                        <p class="project-description">
+                            A feature-rich multi-vendor marketplace built with React, PostgreSQL, Node.js, and Express. Features specialized analytics dashboards for administrators, vendors, and buyers.
+                        </p>
+                        <ul class="project-highlights">
+                            <li><i class="ph ph-caret-right"></i> Dedicated role-based dashboards for admins, vendors, and customers.</li>
+                            <li><i class="ph ph-caret-right"></i> Built efficient RESTful endpoints for product, sales, &amp; order management.</li>
+                            <li><i class="ph ph-caret-right"></i> Integrated Redux Toolkit for predictable, high-performance state control.</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span>React</span>
+                        <span>PostgreSQL</span>
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                        <span>Tailwind CSS</span>
+                        <span>Redux</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leadership & Certifications Section -->
+        <section id="experience" class="experience-section">
+            <div class="section-header hidden-element">
+                <span class="section-tag">04. BEYOND CODE</span>
+                <h2 class="section-title">Leadership &amp; Certifications</h2>
+            </div>
+
+            <div class="experience-grid hidden-element">
+                <div class="glass-card flex-card">
+                    <div class="card-icon-header">
+                        <i class="ph ph-trophy"></i>
+                        <h3>Leadership &amp; Responsibility</h3>
+                    </div>
+                    <div class="card-list">
+                        <div class="list-item">
+                            <div class="item-title">Discipline Team Coordinator</div>
+                            <div class="item-sub">BBD NIIT College Orientation &amp; Induction</div>
+                            <p>Spearheaded discipline and event coordination for two consecutive years, leading technical and orientation initiatives for hundreds of incoming students.</p>
+                        </div>
+                        <div class="list-item">
+                            <div class="item-title">Associate Coordinator - Utkarsh Fest</div>
+                            <div class="item-sub">College Literary Fest</div>
+                            <p>Directed logistics and execution for five literary events simultaneously, leading cross-functional teams to ensure seamless event delivery.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card flex-card">
+                    <div class="card-icon-header">
+                        <i class="ph ph-certificate"></i>
+                        <h3>Certifications &amp; Training</h3>
+                    </div>
+                    <div class="card-list">
+                        <div class="list-item">
+                            <div class="item-title">Design to Deploy – Full Stack Web Journey</div>
+                            <div class="item-sub">Workshop Completion Certification</div>
+                            <p>Hands-on intensive workshop focusing on architectural patterns and production deployment.</p>
+                        </div>
+                        <div class="list-item">
+                            <div class="item-title">90-Hours Full Stack Summer Training</div>
+                            <p>Project-based training program conducted by GRAStech focusing on modern web engineering.</p>
+                        </div>
+                        <div class="list-item">
+                            <div class="item-title">Soft Skill &amp; Professional Leadership</div>
+                            <p>Certification by Learnovate Enterprises in executive communication and problem solving.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="footer-section hidden-element">
+        <div class="footer-container glass-card">
+            <span class="section-tag">05. WHAT'S NEXT?</span>
+            <h2 class="footer-title">Get In Touch</h2>
+            <p class="footer-subtext">
+                Whether you have a full-time opportunity, a technical query, or just want to connect — my inbox is always open.
+            </p>
+            
+            <div class="contact-buttons">
+                <a href="mailto:ravyanshpandey@gmail.com" class="btn btn-primary btn-large">
+                    <i class="ph ph-paper-plane-tilt"></i> Say Hello
+                </a>
+                <a href="tel:+919984245678" class="btn btn-secondary btn-large">
+                    <i class="ph ph-phone-call"></i> +91 9984245678
+                </a>
+            </div>
+
+            <div class="footer-socials">
+                <a href="https://github.com/ravyanshpandey" target="_blank" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+                <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                <a href="mailto:ravyanshpandey@gmail.com" aria-label="Email"><i class="ph ph-envelope"></i></a>
+            </div>
+
+            <div class="footer-credit">
+                <p>Designed &amp; Engineered by <strong>Ravyansh Pandey</strong> &copy; 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
